@@ -6,3 +6,6 @@ https://www.fullstackpython.com/best-python-resources.html
 https://github.com/lzjun567/note/tree/master/note/python
 https://github.com/sslinux/magepython/blob/master/Python%E8%BF%AD%E4%BB%A3%E5%99%A8%E3%80%81%E5%88%97%E8%A1%A8%E8%A7%A3%E6%9E%90%E5%8F%8A%E7%94%9F%E6%88%90%E5%99%A8.md
 https://github.com/selfboot/CS_Offer/blob/master/Python/Iterator_Generator_Yield.md
+
+
+[ Python annotation](https://www.python.org/dev/peps/pep-3107)
