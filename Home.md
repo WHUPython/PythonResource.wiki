@@ -10,5 +10,6 @@ https://github.com/selfboot/CS_Offer/blob/master/Python/Iterator_Generator_Yield
 
 [ Python annotation](https://www.python.org/dev/peps/pep-3107)
 
-[TensorFlow 2.0 + Keras Overview for Deep Learning Researchers](https://colab.research.google.com/drive/1UCJt8EYjlzCs1H1d1X0iDGYJsHKwu-NO#scrollTo=W15eefa2Q5hA)
-This document serves as an introduction, crash course, and quick API reference for TensorFlow 2.0.
+[TensorFlow 2.0 + Keras Overview for Deep Learning Researchers](https://colab.research.google.com/drive/1UCJt8EYjlzCs1H1d1X0iDGYJsHKwu-NO#scrollTo=W15eefa2Q5hA)  
+This document serves as an introduction, crash course, and quick API reference for TensorFlow 2.0.  
+[hash table](https://www.data-structures-in-practice.com/hash-tables/)  
